@@ -1,0 +1,38 @@
+<form
+  class="d-flex align-items-center gap-2 gap-sm-3 form-inline-group"
+  style="flex-wrap: nowrap"
+>
+  <select
+    id="keyword-filter"
+    name="keywordFilter"
+    class="styled-select"
+    aria-label="Select search filter"
+  >
+    <option value="fulltext">in Full Text</option>
+    <option value="title">in Title</option>
+    <option value="abstract">in Abstract</option>
+  </select>
+  <input
+    type="text"
+    id="keyword-search-input"
+    name="keywordSearch"
+    placeholder="What are you looking for?"
+    class="form-control flex-grow-1"
+    autocomplete="off"
+  />
+
+  <div>
+    <button type="submit" class="btn-search" aria-label="Search">
+      <i class="fas fa-search"></i>
+    </button>
+
+    <button
+      type="submit"
+      class="btn-search-icon"
+      aria-label="Settings"
+      style="position: relative; left: 4rem"
+    >
+      <i class="fas fa-cog text-white text-[18px]"></i>
+    </button>
+  </div>
+</form>
